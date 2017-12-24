@@ -1,0 +1,1 @@
+Ideas for revising Hamcrest to take advantage of Java 8 or 9 functional style and interfaces.
